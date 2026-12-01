@@ -127,7 +127,7 @@ func TestMultiplyBottomK(t *testing.T) {
 			got := multiplyBottomK(tt.input, tt.k)
 
 			if !reflect.DeepEqual(got, tt.want) {
-				t.Errorf("multiplyTopK(%v) = %v, want %v", tt.input, got, tt.want)
+				t.Errorf("multiplyBottomK(%v) = %v, want %v", tt.input, got, tt.want)
 			}
 		})
 	}
